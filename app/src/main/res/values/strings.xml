@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mini Calendar</string>
+    <string name="add_event">Add event</string>
+    <string name="no_events">No events</string>
+    <string name="event_hint">Event title</string>
+    <string name="delete_event">Delete this event?</string>
+    <string name="delete">Delete</string>
+</resources>
